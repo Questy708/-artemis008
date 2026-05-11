@@ -164,30 +164,37 @@ export default function UndergraduateStudy({ goToPage }: UndergraduateStudyProps
     <div className="flex flex-col bg-white w-full">
 
       {/* ═══════════════════════════════════════════
-          1. HERO — Dark full-bleed, max-w-[1800px] content
+          1. HERO — Landscape image, wider than content but NOT full-bleed
+          max-w-[1800px] container with white margins on sides
+          Rectangular landscape shape, text aligns with content left edge
           ═══════════════════════════════════════════ */}
-      <section className="relative w-full h-[65vh] min-h-[480px] overflow-hidden bg-[#0a0a0a]">
-        <img
-          src="https://images.unsplash.com/photo-1523050335102-c3250d857224?auto=format&fit=crop&q=80&w=2560"
-          className="absolute inset-0 w-full h-full object-cover grayscale opacity-40"
-          alt="Undergraduate Study at Artemis"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
-        <div className="relative z-10 flex flex-col justify-end h-full max-w-[1800px] mx-auto w-full px-8 lg:px-20 pb-16">
-          <div className="mb-6 flex items-center space-x-3">
-            <span className="w-8 h-[1px] bg-[#8A0000]"></span>
-            <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">
-              Homo Eruditus
-            </span>
+      <section className="w-full bg-[#0a0a0a] pt-0">
+        <div className="max-w-[1800px] mx-auto px-8 lg:px-20">
+          <div className="relative w-full aspect-[21/9] min-h-[340px] overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1523050335102-c3250d857224?auto=format&fit=crop&q=80&w=2560"
+              className="absolute inset-0 w-full h-full object-cover grayscale opacity-40"
+              alt="Undergraduate Study at Artemis"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
+            {/* Text overlay — aligns with content left edge below */}
+            <div className="relative z-10 flex flex-col justify-end h-full pb-12 lg:pb-16">
+              <div className="mb-5 flex items-center space-x-3">
+                <span className="w-8 h-[1px] bg-[#8A0000]"></span>
+                <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">
+                  Homo Eruditus
+                </span>
+              </div>
+              <h1 className="text-[44px] md:text-[60px] font-extrabold leading-[1.05] tracking-tighter text-white mb-4">
+                Undergraduate<br />Study
+              </h1>
+              <p className="text-[17px] text-white/60 max-w-xl leading-relaxed font-light">
+                At Artemis, college is a time to explore, exercise curiosity, and discover new
+                interests and abilities. We provide an immersive, collaborative, and inspiring
+                environment where a broadly informed, highly disciplined intellect can thrive.
+              </p>
+            </div>
           </div>
-          <h1 className="text-[52px] md:text-[72px] font-extrabold leading-[1] tracking-tighter text-white mb-5">
-            Undergraduate<br />Study
-          </h1>
-          <p className="text-[18px] text-white/60 max-w-xl leading-relaxed font-light">
-            At Artemis, college is a time to explore, exercise curiosity, and discover new
-            interests and abilities. We provide an immersive, collaborative, and inspiring
-            environment where a broadly informed, highly disciplined intellect can thrive.
-          </p>
         </div>
       </section>
 

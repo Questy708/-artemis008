@@ -129,6 +129,11 @@ function useInView(threshold = 0.15) {
  *      Only TEXT content is constrained and centered.
  */
 
+/* ─── Layout constants ─── */
+const CONTENT_MAX_W = 'max-w-[1400px]';
+const HERO_MAX_W = 'max-w-[1800px]';
+const CONTENT_PX = 'px-8 lg:px-20';
+
 /* ─── Component ─── */
 export default function Education({ goToPage }: EducationProps) {
   const approachAnim = useInView();
@@ -160,32 +165,37 @@ export default function Education({ goToPage }: EducationProps) {
     <div className="flex flex-col bg-white w-full">
 
       {/* ═══════════════════════════════════════════
-          1. HERO — FULL-BLEED image, NO max-width container
-          The image spans 100% of the viewport.
-          Only the text overlay is positioned inside a centered container.
+          1. HERO — Landscape image, wider than content but NOT full-bleed
+          Image container: max-w-[1800px] (wider than content's 1400px) → white margins on sides
+          Shape: rectangular landscape (aspect-[21/9]) — wider than tall
+          Text: aligns with the left edge of content sections below
           ═══════════════════════════════════════════ */}
-      <section className="relative w-full h-[60vh] min-h-[440px] overflow-hidden">
-        <img
-          src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=2560"
-          className="absolute inset-0 w-full h-full object-cover grayscale"
-          alt="Education at Artemis"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
-        {/* Text overlay — centered container, but image is full-bleed */}
-        <div className="relative z-10 flex flex-col justify-end h-full max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-16">
-          <div className="mb-6 flex items-center space-x-3">
-            <span className="w-8 h-[1px] bg-[#8A0000]"></span>
-            <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">
-              Homo Eruditus
-            </span>
+      <section className="w-full py-0">
+        <div className={`${HERO_MAX_W} mx-auto ${CONTENT_PX}`}>
+          <div className="relative w-full aspect-[21/9] min-h-[320px] overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=2560"
+              className="absolute inset-0 w-full h-full object-cover grayscale"
+              alt="Education at Artemis"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+            {/* Text overlay — aligns with content left edge below */}
+            <div className="relative z-10 flex flex-col justify-end h-full pb-12 lg:pb-16">
+              <div className="mb-5 flex items-center space-x-3">
+                <span className="w-8 h-[1px] bg-[#8A0000]"></span>
+                <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">
+                  Homo Eruditus
+                </span>
+              </div>
+              <h1 className="text-[44px] md:text-[60px] font-extrabold leading-[1.05] tracking-tighter text-white mb-4">
+                Education at<br />Artemis
+              </h1>
+              <p className="text-[17px] text-white/70 max-w-xl leading-relaxed font-light">
+                Transforming human potential through learning for life. We move beyond static degrees
+                to dynamic, skill-based certifications and interdisciplinary exploration.
+              </p>
+            </div>
           </div>
-          <h1 className="text-[48px] md:text-[64px] font-extrabold leading-[1.05] tracking-tighter text-white mb-5">
-            Education at<br />Artemis
-          </h1>
-          <p className="text-[18px] text-white/70 max-w-xl leading-relaxed font-light">
-            Transforming human potential through learning for life. We move beyond static degrees
-            to dynamic, skill-based certifications and interdisciplinary exploration.
-          </p>
         </div>
       </section>
 
@@ -512,12 +522,12 @@ export default function Education({ goToPage }: EducationProps) {
       </section>
 
       {/* ═══════════════════════════════════════════
-          6. GLOBAL LEARNING — FULL-BLEED image with overlay card
-          The image spans 100% viewport width (like the hero).
-          Only the overlay card and section divider are inside the container.
+          6. GLOBAL LEARNING — Landscape image with overlay card
+          Same pattern as hero: max-w-[1800px] container, wider than content
+          but NOT full-bleed. White margins on sides.
           ═══════════════════════════════════════════ */}
       <section id="global" className="scroll-mt-[110px] w-full bg-white">
-        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
+        <div className={`${CONTENT_MAX_W} mx-auto ${CONTENT_PX} py-16 lg:py-24`}>
           <div
             ref={globalAnim.ref}
             className={`transition-all duration-700 ${globalAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -533,33 +543,35 @@ export default function Education({ goToPage }: EducationProps) {
           </div>
         </div>
 
-        {/* Full-bleed image — breaks OUT of the content container */}
-        <div className="relative w-full min-h-[420px] md:min-h-[500px] overflow-hidden">
-          <img
-            src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=2560"
-            alt="Global Learning at Artemis"
-            className="absolute inset-0 w-full h-full object-cover grayscale"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
-          <div className="relative z-10 max-w-[1400px] mx-auto px-8 lg:px-20 h-full flex items-end min-h-[420px] md:min-h-[500px] pb-10 md:pb-14">
-            <div className="bg-white max-w-md p-8 md:p-10 shadow-xl">
-              <div className="text-[10px] font-bold text-[#8A0000] tracking-widest mb-3 uppercase">
-                Global Initiative
+        {/* Wider-than-content image — max-w-[1800px] with white margins */}
+        <div className={`${HERO_MAX_W} mx-auto ${CONTENT_PX}`}>
+          <div className="relative w-full aspect-[21/9] min-h-[320px] overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=2560"
+              alt="Global Learning at Artemis"
+              className="absolute inset-0 w-full h-full object-cover grayscale"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
+            <div className="relative z-10 h-full flex items-end pb-10 md:pb-14">
+              <div className="bg-white max-w-md p-8 md:p-10 shadow-xl">
+                <div className="text-[10px] font-bold text-[#8A0000] tracking-widest mb-3 uppercase">
+                  Global Initiative
+                </div>
+                <h3 className="text-[26px] font-bold text-[#141414] mb-3 leading-tight">
+                  The world is your campus
+                </h3>
+                <p className="text-[15px] text-gray-600 leading-[1.7] mb-6">
+                  People come from afar to study at Artemis, and our students learn and grow through
+                  international travel, research partnerships, and cross-cultural exchange programs
+                  spanning six continents.
+                </p>
+                <button
+                  onClick={() => goToPage('collegium-alliance')}
+                  className="text-[11px] font-bold uppercase tracking-widest border-b-2 border-[#8A0000] text-[#8A0000] pb-1 hover:text-black hover:border-black transition-colors"
+                >
+                  Explore Global Programs &rarr;
+                </button>
               </div>
-              <h3 className="text-[26px] font-bold text-[#141414] mb-3 leading-tight">
-                The world is your campus
-              </h3>
-              <p className="text-[15px] text-gray-600 leading-[1.7] mb-6">
-                People come from afar to study at Artemis, and our students learn and grow through
-                international travel, research partnerships, and cross-cultural exchange programs
-                spanning six continents.
-              </p>
-              <button
-                onClick={() => goToPage('collegium-alliance')}
-                className="text-[11px] font-bold uppercase tracking-widest border-b-2 border-[#8A0000] text-[#8A0000] pb-1 hover:text-black hover:border-black transition-colors"
-              >
-                Explore Global Programs &rarr;
-              </button>
             </div>
           </div>
         </div>
