@@ -165,35 +165,37 @@ export default function ArtemisApp() {
         goToPage={goToPage} 
       />
 
-      {isHome ? (
-        /* ─── Homepage: sidebar + content side-by-side ─── */
-        <div className="flex flex-1">
-          <Sidebar 
-            isOpen={isSidebarOpen}
-            onClose={() => setSidebarOpen(false)}
-            goHome={() => { setCurrentPage('home'); setSidebarOpen(false); }}
-            goToPage={goToPage}
-          />
-          <main className="flex-1 flex flex-col min-w-0">
-            {renderPage()}
-          </main>
-        </div>
-      ) : (
-        /* ─── Subpages: full-viewport-width content, no sidebar in flow ─── */
-        <>
-          {/* Mobile drawer only — uses fixed positioning, zero layout impact */}
-          <Sidebar 
-            isOpen={isSidebarOpen}
-            onClose={() => setSidebarOpen(false)}
-            goHome={() => { setCurrentPage('home'); setSidebarOpen(false); }}
-            goToPage={goToPage}
-            hideDesktopSidebar={true}
-          />
-          <main className="flex-1 flex flex-col w-full">
-            {renderPage()}
-          </main>
-        </>
-      )}
+      <div className="flex flex-1 justify-center relative">
+        {isHome ? (
+          /* ─── Homepage: sidebar + content side-by-side, centered at max 1440px ─── */
+          <div className="flex w-full max-w-[1440px]">
+            <Sidebar 
+              isOpen={isSidebarOpen}
+              onClose={() => setSidebarOpen(false)}
+              goHome={() => { setCurrentPage('home'); setSidebarOpen(false); }}
+              goToPage={goToPage}
+            />
+            <main className="flex-1 flex flex-col min-w-0">
+              {renderPage()}
+            </main>
+          </div>
+        ) : (
+          /* ─── Subpages: full-viewport-width content, no sidebar in flow ─── */
+          <div className="w-full">
+            {/* Mobile drawer only — uses fixed positioning, zero layout impact */}
+            <Sidebar 
+              isOpen={isSidebarOpen}
+              onClose={() => setSidebarOpen(false)}
+              goHome={() => { setCurrentPage('home'); setSidebarOpen(false); }}
+              goToPage={goToPage}
+              hideDesktopSidebar={true}
+            />
+            <main className="flex flex-col w-full">
+              {renderPage()}
+            </main>
+          </div>
+        )}
+      </div>
     </div>
   );
 }
