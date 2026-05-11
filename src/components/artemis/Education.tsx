@@ -165,32 +165,34 @@ export default function Education({ goToPage }: EducationProps) {
     <div className="flex flex-col bg-white w-full">
 
       {/* ═══════════════════════════════════════════
-          1. HERO — Landscape image, wider than content but NOT full-bleed
-          Image container: max-w-[1800px] (wider than content's 1400px) → white margins on sides
-          Shape: rectangular landscape (aspect-[21/9]) — wider than tall
-          Text: aligns with the left edge of content sections below
+          1. HERO — Wider-than-content landscape rectangle
+          Image container: max-w-[1800px] — extends ~400px wider than content
+          Shape: h-[45vh] — clear landscape rectangle (wider than tall)
+          Text: absolute inset-0 with max-w-[1400px] mx-auto px-8 lg:px-20
+                → IDENTICAL container spec to content sections below
+                → guarantees text left-edge alignment at all viewport widths
           ═══════════════════════════════════════════ */}
-      <section className="w-full py-0">
-        <div className={`${HERO_MAX_W} mx-auto ${CONTENT_PX}`}>
-          <div className="relative w-full aspect-[21/9] min-h-[320px] overflow-hidden">
+      <section className="w-full">
+        <div className={`${HERO_MAX_W} mx-auto`}>
+          <div className="relative h-[45vh] min-h-[340px] overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=2560"
               className="absolute inset-0 w-full h-full object-cover grayscale"
               alt="Education at Artemis"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
-            {/* Text overlay — aligns with content left edge below */}
-            <div className="relative z-10 flex flex-col justify-end h-full pb-12 lg:pb-16">
-              <div className="mb-5 flex items-center space-x-3">
+            {/* Text overlay — same container spec as content sections below */}
+            <div className="absolute inset-0 flex flex-col justify-end max-w-[1400px] mx-auto px-8 lg:px-20 pb-16">
+              <div className="mb-6 flex items-center space-x-3">
                 <span className="w-8 h-[1px] bg-[#8A0000]"></span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">
                   Homo Eruditus
                 </span>
               </div>
-              <h1 className="text-[44px] md:text-[60px] font-extrabold leading-[1.05] tracking-tighter text-white mb-4">
+              <h1 className="text-[48px] md:text-[64px] font-extrabold leading-[1.05] tracking-tighter text-white mb-5">
                 Education at<br />Artemis
               </h1>
-              <p className="text-[17px] text-white/70 max-w-xl leading-relaxed font-light">
+              <p className="text-[18px] text-white/70 max-w-xl leading-relaxed font-light">
                 Transforming human potential through learning for life. We move beyond static degrees
                 to dynamic, skill-based certifications and interdisciplinary exploration.
               </p>
@@ -522,9 +524,9 @@ export default function Education({ goToPage }: EducationProps) {
       </section>
 
       {/* ═══════════════════════════════════════════
-          6. GLOBAL LEARNING — Landscape image with overlay card
-          Same pattern as hero: max-w-[1800px] container, wider than content
-          but NOT full-bleed. White margins on sides.
+          6. GLOBAL LEARNING — Wider-than-content image with overlay card
+          Same pattern as hero: max-w-[1800px] container, h-[45vh]
+          Text overlay card: positioned inside max-w-[1400px] container
           ═══════════════════════════════════════════ */}
       <section id="global" className="scroll-mt-[110px] w-full bg-white">
         <div className={`${CONTENT_MAX_W} mx-auto ${CONTENT_PX} py-16 lg:py-24`}>
@@ -543,16 +545,17 @@ export default function Education({ goToPage }: EducationProps) {
           </div>
         </div>
 
-        {/* Wider-than-content image — max-w-[1800px] with white margins */}
-        <div className={`${HERO_MAX_W} mx-auto ${CONTENT_PX}`}>
-          <div className="relative w-full aspect-[21/9] min-h-[320px] overflow-hidden">
+        {/* Wider-than-content image */}
+        <div className={`${HERO_MAX_W} mx-auto`}>
+          <div className="relative h-[45vh] min-h-[340px] overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=2560"
               alt="Global Learning at Artemis"
               className="absolute inset-0 w-full h-full object-cover grayscale"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
-            <div className="relative z-10 h-full flex items-end pb-10 md:pb-14">
+            {/* Card positioned inside content-aligned container */}
+            <div className="absolute inset-0 flex items-end max-w-[1400px] mx-auto px-8 lg:px-20 pb-10 md:pb-14">
               <div className="bg-white max-w-md p-8 md:p-10 shadow-xl">
                 <div className="text-[10px] font-bold text-[#8A0000] tracking-widest mb-3 uppercase">
                   Global Initiative

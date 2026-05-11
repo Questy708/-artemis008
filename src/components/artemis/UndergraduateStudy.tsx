@@ -164,31 +164,33 @@ export default function UndergraduateStudy({ goToPage }: UndergraduateStudyProps
     <div className="flex flex-col bg-white w-full">
 
       {/* ═══════════════════════════════════════════
-          1. HERO — Landscape image, wider than content but NOT full-bleed
-          max-w-[1800px] container with white margins on sides
-          Rectangular landscape shape, text aligns with content left edge
+          1. HERO — Wider-than-content landscape rectangle
+          Image container: max-w-[1800px] — extends ~400px wider than content
+          Shape: h-[45vh] — clear landscape rectangle (wider than tall)
+          Text: absolute inset-0 with max-w-[1400px] mx-auto px-8 lg:px-20
+                → IDENTICAL container spec to content sections below
           ═══════════════════════════════════════════ */}
-      <section className="w-full bg-[#0a0a0a] pt-0">
-        <div className="max-w-[1800px] mx-auto px-8 lg:px-20">
-          <div className="relative w-full aspect-[21/9] min-h-[340px] overflow-hidden">
+      <section className="w-full">
+        <div className="max-w-[1800px] mx-auto">
+          <div className="relative h-[45vh] min-h-[340px] overflow-hidden bg-[#0a0a0a]">
             <img
               src="https://images.unsplash.com/photo-1523050335102-c3250d857224?auto=format&fit=crop&q=80&w=2560"
               className="absolute inset-0 w-full h-full object-cover grayscale opacity-40"
               alt="Undergraduate Study at Artemis"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
-            {/* Text overlay — aligns with content left edge below */}
-            <div className="relative z-10 flex flex-col justify-end h-full pb-12 lg:pb-16">
-              <div className="mb-5 flex items-center space-x-3">
+            {/* Text overlay — same container spec as content sections below */}
+            <div className="absolute inset-0 flex flex-col justify-end max-w-[1400px] mx-auto px-8 lg:px-20 pb-16">
+              <div className="mb-6 flex items-center space-x-3">
                 <span className="w-8 h-[1px] bg-[#8A0000]"></span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">
                   Homo Eruditus
                 </span>
               </div>
-              <h1 className="text-[44px] md:text-[60px] font-extrabold leading-[1.05] tracking-tighter text-white mb-4">
+              <h1 className="text-[48px] md:text-[64px] font-extrabold leading-[1.05] tracking-tighter text-white mb-5">
                 Undergraduate<br />Study
               </h1>
-              <p className="text-[17px] text-white/60 max-w-xl leading-relaxed font-light">
+              <p className="text-[18px] text-white/60 max-w-xl leading-relaxed font-light">
                 At Artemis, college is a time to explore, exercise curiosity, and discover new
                 interests and abilities. We provide an immersive, collaborative, and inspiring
                 environment where a broadly informed, highly disciplined intellect can thrive.

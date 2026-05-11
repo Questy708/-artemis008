@@ -143,14 +143,16 @@ export default function HowWeAreRun({ goToPage }: Props) {
       </div>
 
       {/* ── Hero Section ── */}
-      <section className="relative w-full h-[50vh] min-h-[380px] overflow-hidden">
-        <img
-          src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=1800"
-          className="absolute inset-0 w-full h-full object-cover grayscale"
-          alt="How Artemis is run"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
-        <div className="relative z-10 flex flex-col justify-end h-full max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-16">
+      <section className="w-full">
+        <div className="max-w-[1800px] mx-auto">
+          <div className="relative h-[45vh] min-h-[340px] overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=1800"
+              className="absolute inset-0 w-full h-full object-cover grayscale"
+              alt="How Artemis is run"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+            <div className="absolute inset-0 flex flex-col justify-end max-w-[1400px] mx-auto px-8 lg:px-20 pb-16">
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">Governance</span>
@@ -161,6 +163,8 @@ export default function HowWeAreRun({ goToPage }: Props) {
           <p className="text-[18px] text-white/70 max-w-xl leading-relaxed font-light">
             Artemis is governed as a dynamic commons — a federation of schools, guilds, and civic bodies where power is distributed, not concentrated. Our structure is designed for agility, transparency, and epistemic accountability.
           </p>
+            </div>
+          </div>
         </div>
       </section>
 

@@ -94,14 +94,16 @@ export default function TheUniversity({ goToPage }: Props) {
       </div>
 
       {/* ── Hero Section ── */}
-      <section className="relative w-full h-[55vh] min-h-[400px] overflow-hidden">
-        <img
-          src="https://images.unsplash.com/photo-1523240715630-34360e206004?auto=format&fit=crop&q=80&w=1800"
-          className="absolute inset-0 w-full h-full object-cover grayscale"
-          alt="The University of Artemis"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
-        <div className="relative z-10 flex flex-col justify-end h-full max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-16">
+      <section className="w-full">
+        <div className="max-w-[1800px] mx-auto">
+          <div className="relative h-[45vh] min-h-[340px] overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1523240715630-34360e206004?auto=format&fit=crop&q=80&w=1800"
+              className="absolute inset-0 w-full h-full object-cover grayscale"
+              alt="The University of Artemis"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+            <div className="absolute inset-0 flex flex-col justify-end max-w-[1400px] mx-auto px-8 lg:px-20 pb-16">
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">
@@ -116,6 +118,8 @@ export default function TheUniversity({ goToPage }: Props) {
             decentralized, global institution founded in 2024 by Abraham Kyeyune, reimagining the
             ancient guild model of the universitas for the digital age.
           </p>
+            </div>
+          </div>
         </div>
       </section>
 

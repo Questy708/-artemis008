@@ -506,16 +506,20 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
       </div>
 
       {/* Hero */}
-      <section className="relative w-full h-[45vh] min-h-[340px] overflow-hidden group">
-        <img src={center.heroImg} alt={center.name} className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 hover:scale-105 transition-all duration-700" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
-        <div className="relative z-10 flex flex-col justify-end h-full max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-14">
+      <section className="w-full">
+        <div className="max-w-[1800px] mx-auto">
+          <div className="relative h-[45vh] min-h-[340px] overflow-hidden group">
+            <img src={center.heroImg} alt={center.name} className="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 hover:scale-105 transition-all duration-700" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+            <div className="absolute inset-0 flex flex-col justify-end max-w-[1400px] mx-auto px-8 lg:px-20 pb-14">
           <div className="mb-6 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">Center of Inquiry</span>
           </div>
           <h1 className="text-[38px] md:text-[48px] font-extrabold leading-[1.05] tracking-tighter text-white mb-3">{center.name}</h1>
           <p className="text-[16px] text-white/70 max-w-xl leading-relaxed font-light">{center.nodes}</p>
+            </div>
+          </div>
         </div>
       </section>
 
