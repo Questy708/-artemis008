@@ -120,7 +120,7 @@ export default function Apply({ goToPage }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* Sticky sub-header */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
+      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-8 lg:px-20 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
         <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
           Admissions + Aid
         </h2>
@@ -131,7 +131,7 @@ export default function Apply({ goToPage }: Props) {
         </div>
       </div>
 
-      <div id="application" className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pt-16 mb-24">
+      <div id="application" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pt-16 mb-24">
         <h1 className="text-[52px] font-extrabold leading-[1.05] tracking-tighter text-gray-900 mb-4 uppercase">
           Application for Admission
         </h1>

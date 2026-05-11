@@ -77,15 +77,19 @@ export default function CampusLife({ goToPage }: CampusLifeProps) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── 1. Sticky Sub-header ── */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          Campus Life
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#living" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Living</a>
-          <a href="#traditions" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Traditions</a>
-          <a href="#community" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Community</a>
-          <a href="#explore" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Explore</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              Campus Life
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#living" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Living</a>
+              <a href="#traditions" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Traditions</a>
+              <a href="#community" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Community</a>
+              <a href="#explore" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Explore</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -116,10 +120,10 @@ export default function CampusLife({ goToPage }: CampusLifeProps) {
       </section>
 
       {/* ── 3. Living Commons — section divider with two-column ── */}
-      <section id="living" className="scroll-mt-24 py-20">
+      <section id="living" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={heroAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${heroAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${heroAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           {/* Section divider */}
           <div className="relative flex items-center mb-16">
@@ -170,10 +174,10 @@ export default function CampusLife({ goToPage }: CampusLifeProps) {
       </section>
 
       {/* ── 4. The Commons — 4-card grid on gray-50 ── */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-gray-50 py-16 lg:py-24">
         <div
           ref={commonsCardsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${commonsCardsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${commonsCardsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -209,10 +213,10 @@ export default function CampusLife({ goToPage }: CampusLifeProps) {
       </section>
 
       {/* ── 5. Traditions & Rituals — card-and-image parallax ── */}
-      <section id="traditions" className="scroll-mt-24 py-20">
+      <section id="traditions" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={traditionsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${traditionsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${traditionsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           {/* Section divider */}
           <div className="relative flex items-center mb-16">
@@ -273,10 +277,10 @@ export default function CampusLife({ goToPage }: CampusLifeProps) {
       </section>
 
       {/* ── 6. Stats row ── */}
-      <section id="community" className="scroll-mt-24 py-20 bg-gray-50">
+      <section id="community" className="scroll-mt-24 py-16 lg:py-24 bg-gray-50">
         <div
           ref={statsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -301,10 +305,10 @@ export default function CampusLife({ goToPage }: CampusLifeProps) {
       </section>
 
       {/* ── 7. Student Life link grid ── */}
-      <section id="explore" className="scroll-mt-24 py-20">
+      <section id="explore" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={studentLifeAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${studentLifeAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${studentLifeAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -341,8 +345,8 @@ export default function CampusLife({ goToPage }: CampusLifeProps) {
       </section>
 
       {/* ── 8. Crimson CTA bar ── */}
-      <section className="bg-[#8A0000] py-16 px-6 lg:px-16">
-        <div className="max-w-[1000px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <section className="bg-[#8A0000] py-16 px-8 lg:px-20">
+        <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <h2 className="text-[28px] md:text-[36px] font-extrabold leading-tight tracking-tighter text-white mb-2">
               Experience Artemis in person

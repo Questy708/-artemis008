@@ -81,15 +81,19 @@ export default function TheUniversity({ goToPage }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── Sub-header ── */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          The University
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#micro-colleges" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Micro-Colleges</a>
-          <a href="#schools" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Schools</a>
-          <a href="#press" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Press</a>
-          <a href="#lifelong-learning" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Lifelong Learning</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              The University
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#micro-colleges" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Micro-Colleges</a>
+              <a href="#schools" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Schools</a>
+              <a href="#press" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Press</a>
+              <a href="#lifelong-learning" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Lifelong Learning</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -124,7 +128,7 @@ export default function TheUniversity({ goToPage }: Props) {
       </section>
 
       {/* ── Pages in This Section ── */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div className="relative flex items-center mb-12">
           <div className="flex-grow border-t border-gray-200"></div>
           <span className="mx-4 text-[12px] font-bold uppercase tracking-[0.2em] text-gray-500">
@@ -152,7 +156,7 @@ export default function TheUniversity({ goToPage }: Props) {
       </section>
 
       {/* ── The Micro-Colleges ── */}
-      <section id="micro-colleges" className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-24">
+      <section id="micro-colleges" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-24">
         <div
           ref={microCollegesAnim.ref}
           className={`transition-all duration-700 ${microCollegesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -204,8 +208,8 @@ export default function TheUniversity({ goToPage }: Props) {
       </section>
 
       {/* ── Role of Micro-Colleges and the Network ── */}
-      <section className="bg-gray-50 py-20">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div
             ref={roleAnim.ref}
             className={`transition-all duration-700 ${roleAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -286,7 +290,7 @@ export default function TheUniversity({ goToPage }: Props) {
       </section>
 
       {/* ── Schools and Research Divisions ── */}
-      <section id="schools" className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-24">
+      <section id="schools" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-24">
         <div
           ref={schoolsAnim.ref}
           className={`transition-all duration-700 ${schoolsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -343,7 +347,7 @@ export default function TheUniversity({ goToPage }: Props) {
       </section>
 
       {/* ── Artemis University Press ── */}
-      <section id="press" className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-24">
+      <section id="press" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-24">
         <div
           ref={pressAnim.ref}
           className={`transition-all duration-700 ${pressAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -411,7 +415,7 @@ export default function TheUniversity({ goToPage }: Props) {
 
       {/* ── Artemis Lifelong Learning ── */}
       <section id="lifelong-learning" className="bg-gray-50 py-24">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div
             ref={lifelongAnim.ref}
             className={`transition-all duration-700 ${lifelongAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}

@@ -105,14 +105,18 @@ export default function CollegiumAlliance({ goToPage }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── Sub-header ── */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          Global Alliance
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#network" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Network</a>
-          <a href="#partnerships" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Partnerships</a>
-          <a href="#nodes" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Nodes</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              Global Alliance
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#network" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Network</a>
+              <a href="#partnerships" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Partnerships</a>
+              <a href="#nodes" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Nodes</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -143,7 +147,7 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 3. Overview Section ── */}
-      <section id="network" className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section id="network" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={overviewAnim.ref}
           className={`transition-all duration-700 ${overviewAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -188,8 +192,8 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 4. Founding Members Grid ── */}
-      <section id="partnerships" className="bg-gray-50 py-20">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+      <section id="partnerships" className="bg-gray-50 py-16 lg:py-24">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div
             ref={membersAnim.ref}
             className={`transition-all duration-700 ${membersAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -283,7 +287,7 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 5. How the Alliance Works ── */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={howAnim.ref}
           className={`transition-all duration-700 ${howAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -315,8 +319,8 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 6. Stats Section ── */}
-      <section id="nodes" className="bg-gray-50 py-20 px-6 lg:px-16">
-        <div className="max-w-[1000px] mx-auto">
+      <section id="nodes" className="bg-gray-50 py-16 lg:py-24 px-8 lg:px-20">
+        <div className="max-w-[1400px] mx-auto">
           <div
             ref={statsAnim.ref}
             className={`transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -341,8 +345,8 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 7. Card-and-Image Parallax Section ── */}
-      <section className="py-20 px-6 lg:px-16">
-        <div className="max-w-[1000px] mx-auto">
+      <section className="py-20 px-8 lg:px-20">
+        <div className="max-w-[1400px] mx-auto">
           <div
             ref={parallaxAnim.ref}
             className={`transition-all duration-700 ${parallaxAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -381,7 +385,7 @@ export default function CollegiumAlliance({ goToPage }: Props) {
 
       {/* ── 8. Crimson CTA Bar ── */}
       <section className="bg-[#8A0000] py-16">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <h2 className="text-[32px] md:text-[40px] font-extrabold leading-tight tracking-tighter text-white mb-2">
               Ready to join the Alliance?

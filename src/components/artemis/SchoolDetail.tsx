@@ -195,7 +195,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
   if (!data) {
     return (
       <div className="flex flex-col bg-white">
-        <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 h-[60px] shadow-sm">
+        <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-8 lg:px-20 shrink-0 h-[60px] shadow-sm">
           <h2
             className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap cursor-pointer hover:opacity-80"
             onClick={() => goToPage('colleges')}
@@ -203,7 +203,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
             Our Colleges
           </h2>
         </div>
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pt-16 pb-32">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pt-16 pb-32">
           <h1 className="text-[48px] font-extrabold leading-[1.05] tracking-tighter text-gray-900 mb-8 uppercase">
             {schoolName}
           </h1>
@@ -226,7 +226,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── Sub-header ── */}
-      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 h-[60px] shadow-sm">
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-8 lg:px-20 shrink-0 h-[60px] shadow-sm">
         <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap cursor-pointer hover:opacity-80" onClick={() => goToPage('colleges')}>
           Our Colleges
         </h2>
@@ -264,7 +264,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       </section>
 
       {/* ── 2. ABOUT THE SCHOOL ── */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         {/* Section divider */}
         <div className="relative flex items-center mb-16">
           <div className="flex-grow border-t border-gray-200"></div>
@@ -318,10 +318,10 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       </section>
 
       {/* ── 3. HIGHLIGHTS ── */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-gray-50 py-16 lg:py-24">
         <div
           ref={highlightsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${highlightsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${highlightsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -357,7 +357,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       <section className="py-20">
         <div
           ref={programsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${programsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${programsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           {/* Section divider */}
           <div className="relative flex items-center mb-16">
@@ -404,10 +404,10 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       </section>
 
       {/* ── 5. RESEARCH AREAS ── */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-gray-50 py-16 lg:py-24">
         <div
           ref={researchAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${researchAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${researchAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -442,7 +442,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
 
       {/* ── 6. CARD-AND-IMAGE PARALLAX ── */}
       <section className="py-20">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div className="relative w-full min-h-[380px] md:min-h-[460px] overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1400"
@@ -470,8 +470,8 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       </section>
 
       {/* ── 7. CRIMSON CTA BAR ── */}
-      <section className="bg-[#8A0000] py-16 px-6 lg:px-16">
-        <div className="max-w-[1000px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <section className="bg-[#8A0000] py-16 px-8 lg:px-20">
+        <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <h2 className="text-[28px] md:text-[36px] font-extrabold leading-tight tracking-tighter text-white mb-2">
               Ready to join the {schoolName.split(' ').slice(-1)[0]}?

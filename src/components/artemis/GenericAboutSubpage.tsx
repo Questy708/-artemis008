@@ -339,7 +339,7 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Need-Blind Admissions */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Our Commitment" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -366,8 +366,8 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Accessibility Services */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Accessibility" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
             Removing barriers to learning
@@ -419,7 +419,7 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Financial Access */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Financial Access" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -450,8 +450,8 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Quick Links */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim4.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim4.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Explore" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Related resources</h2>
           <LinkRows links={pageData.access.links} goToPage={goToPage} />
@@ -471,7 +471,7 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Global Network Intro */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Global Presence" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -498,8 +498,8 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Hub Grid */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Our Nodes" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-12">
             Global hubs of inquiry
@@ -530,7 +530,7 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* International Partnerships */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Partnerships" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -561,8 +561,8 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Quick Links */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim4.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim4.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Explore" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Related resources</h2>
           <LinkRows links={pageData.world.links} goToPage={goToPage} />
@@ -582,7 +582,7 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Visiting Artemis Intro */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Plan Your Visit" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -609,8 +609,8 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Open Days & Tours */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Experiences" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-12">
             Open days & tours
@@ -645,7 +645,7 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Travel & Accommodation */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Travel" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -676,8 +676,8 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Quick Links */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim4.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim4.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Explore" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Related resources</h2>
           <LinkRows links={pageData.visit.links} goToPage={goToPage} />
@@ -697,7 +697,7 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Working at Artemis */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Your Career" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -724,8 +724,8 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Job Listings */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Featured Roles" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-12">
             Open positions
@@ -752,7 +752,7 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Benefits */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Benefits" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -791,8 +791,8 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Quick Links */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim4.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim4.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Explore" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Related resources</h2>
           <LinkRows links={pageData.jobs.links} goToPage={goToPage} />
@@ -812,7 +812,7 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Contact Intro */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Connect" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -839,8 +839,8 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Contact Blocks */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Departments" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-12">
             Direct contacts
@@ -868,7 +868,7 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Physical Address */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Location" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -914,8 +914,8 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Quick Links */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim4.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim4.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Explore" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Related resources</h2>
           <LinkRows links={pageData.contact.links} goToPage={goToPage} />
@@ -957,12 +957,16 @@ export default function GenericAboutSubpage({ goToPage, title, id, description }
   return (
     <div className="flex flex-col bg-white">
       {/* Sub-header */}
-      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 h-[60px] shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap cursor-pointer hover:opacity-80" onClick={() => goToPage('about')}>
-          About Artemis
-        </h2>
-        <div className="hidden md:flex space-x-6 text-[12px] font-bold uppercase tracking-widest text-gray-400 overflow-x-auto hide-scrollbar">
-          <span className="text-black whitespace-nowrap border-b-2 border-[#8A0000]">{title}</span>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0 cursor-pointer hover:opacity-80" onClick={() => goToPage('about')}>
+              About Artemis
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <span className="text-black whitespace-nowrap shrink-0 border-b-2 border-[#8A0000]">{title}</span>
+            </div>
+          </div>
         </div>
       </div>
 

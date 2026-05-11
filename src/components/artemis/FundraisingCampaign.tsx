@@ -13,40 +13,56 @@ export default function FundraisingCampaign({ goToPage }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* Sub-header */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          Support Artemis
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#campaign" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Campaign</a>
-          <a href="#giving" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Giving</a>
-          <a href="#impact" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Impact</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              Support Artemis
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#campaign" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Campaign</a>
+              <a href="#giving" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Giving</a>
+              <a href="#impact" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Impact</a>
+            </div>
+          </div>
         </div>
       </div>
 
       {/* Hero Section */}
-      <div className="bg-[#141414] text-white pt-24 pb-24">
-        <div className="max-w-[1000px] mx-auto px-6 lg:px-16">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-            <h1 className="text-[56px] lg:text-[84px] font-extrabold leading-[0.9] tracking-tighter uppercase mb-8">
-              Building the <br className="hidden lg:block"/> Future of Knowledge
-            </h1>
-            <p className="text-[20px] text-gray-300 max-w-2xl leading-relaxed mb-12">
-              The Artemis Founding Campaign is the cornerstone of our mission. Join a select generation of supporters establishing the intellectual and physical foundations of the world&apos;s most agile university.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <button className="px-10 py-4 bg-[#8A0000] text-white text-[13px] font-bold uppercase tracking-widest hover:bg-white hover:text-[#8A0000] transition-colors rounded-lg flex items-center gap-2">
+      <section className="w-full">
+        <div className="max-w-[1800px] mx-auto">
+          <div className="relative h-[45vh] min-h-[340px] overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=1800"
+              className="absolute inset-0 w-full h-full object-cover grayscale"
+              alt="Support Artemis"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+            <div className="absolute inset-0 flex flex-col justify-end max-w-[1400px] mx-auto px-8 lg:px-20 pb-16">
+              <div className="mb-8 flex items-center space-x-3">
+                <span className="w-8 h-[1px] bg-[#8A0000]"></span>
+                <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">Founding Campaign</span>
+              </div>
+              <h1 className="text-[44px] md:text-[56px] font-extrabold leading-[1.05] tracking-tighter text-white mb-6 uppercase">
+                Building the Future<br />of Knowledge
+              </h1>
+              <p className="text-[18px] text-white/70 max-w-xl leading-relaxed font-light mb-8">
+                The Artemis Founding Campaign is the cornerstone of our mission. Join a select generation of supporters establishing the intellectual and physical foundations of the world&apos;s most agile university.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <button className="px-10 py-4 bg-[#8A0000] text-white text-[13px] font-bold uppercase tracking-widest hover:bg-white hover:text-[#8A0000] transition-colors flex items-center gap-2">
                   Donate Now <ArrowRight size={16} />
-              </button>
-              <button className="px-10 py-4 bg-transparent border border-white text-white text-[13px] font-bold uppercase tracking-widest hover:bg-white hover:text-[#141414] transition-colors rounded-lg">
+                </button>
+                <button className="px-10 py-4 bg-transparent border border-white text-white text-[13px] font-bold uppercase tracking-widest hover:bg-white hover:text-[#141414] transition-colors">
                   Explore Impact
-              </button>
+                </button>
+              </div>
             </div>
-          </motion.div>
+          </div>
         </div>
-      </div>
+      </section>
 
-      <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-24">
+      <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         
         {/* Case for Support */}
         <section id="campaign" className="mb-24">

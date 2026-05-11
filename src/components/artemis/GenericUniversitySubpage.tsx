@@ -135,7 +135,7 @@ function FactsAndFigures({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-32">
+      <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-32">
         {/* Key Statistics */}
         <SectionDivider label="Key Statistics" />
 
@@ -269,7 +269,7 @@ function ArtemisGlossary() {
 
   return (
     <>
-      <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-32">
+      <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-32">
         <SectionDivider label="Core Terms" />
 
         {/* Glossary list */}
@@ -338,7 +338,7 @@ function OurEstate({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-32">
+      <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-32">
         {/* Estate at a Glance */}
         <SectionDivider label="At a Glance" />
 
@@ -498,7 +498,7 @@ function Brand({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 pb-32">
+      <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-32">
         {/* Brand Philosophy */}
         <SectionDivider label="Brand Philosophy" />
 
@@ -667,12 +667,16 @@ export default function GenericUniversitySubpage({ goToPage, title, parentTitle,
   return (
     <div className="flex flex-col bg-white">
       {/* Sub-header */}
-      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 h-[60px] shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap cursor-pointer hover:opacity-80" onClick={() => goToPage('the-university')}>
-          The University
-        </h2>
-        <div className="hidden md:flex space-x-6 text-[12px] font-bold uppercase tracking-widest text-gray-400 overflow-x-auto hide-scrollbar">
-          <span className="text-black whitespace-nowrap border-b-2 border-[#8A0000]">{title}</span>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0 cursor-pointer hover:opacity-80" onClick={() => goToPage('the-university')}>
+              The University
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <span className="text-black whitespace-nowrap shrink-0 border-b-2 border-[#8A0000]">{title}</span>
+            </div>
+          </div>
         </div>
       </div>
 

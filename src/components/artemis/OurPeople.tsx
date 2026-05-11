@@ -80,14 +80,18 @@ export default function OurPeople({ goToPage }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── Sub-header ── */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          Our People
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#faculty" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Faculty</a>
-          <a href="#staff" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Staff</a>
-          <a href="#leadership" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Leadership</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              Our People
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#faculty" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Faculty</a>
+              <a href="#staff" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Staff</a>
+              <a href="#leadership" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Leadership</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -120,7 +124,7 @@ export default function OurPeople({ goToPage }: Props) {
       </section>
 
       {/* ── 2. EXPLORE ── */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={exploreAnim.ref}
           className={`transition-all duration-700 ${exploreAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -162,10 +166,10 @@ export default function OurPeople({ goToPage }: Props) {
       </section>
 
       {/* ── 3. LEADERSHIP ── */}
-      <section id="leadership" className="bg-gray-50 py-20">
+      <section id="leadership" className="bg-gray-50 py-16 lg:py-24">
         <div
           ref={leadershipAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${leadershipAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${leadershipAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           {/* Red line accent */}
           <div className="mb-8 flex items-center space-x-3">
@@ -219,7 +223,7 @@ export default function OurPeople({ goToPage }: Props) {
       <section id="faculty" className="py-20">
         <div
           ref={spotlightAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${spotlightAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${spotlightAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -261,10 +265,10 @@ export default function OurPeople({ goToPage }: Props) {
       </section>
 
       {/* ── 5. BY THE NUMBERS ── */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-gray-50 py-16 lg:py-24">
         <div
           ref={statsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -304,7 +308,7 @@ export default function OurPeople({ goToPage }: Props) {
       <section id="staff" className="py-20">
         <div
           ref={workingAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${workingAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${workingAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>

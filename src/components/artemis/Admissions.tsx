@@ -117,16 +117,20 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── Sticky Sub-header ── */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          Admissions + Aid
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#paths" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Paths</a>
-          <a href="#cycles" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Cycles</a>
-          <a href="#aid" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Aid</a>
-          <a href="#apply" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Apply</a>
-          <a href="#info" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Info</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              Admissions + Aid
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#paths" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Paths</a>
+              <a href="#cycles" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Cycles</a>
+              <a href="#aid" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Aid</a>
+              <a href="#apply" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Apply</a>
+              <a href="#info" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Info</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -157,10 +161,10 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
       </section>
 
       {/* ── 2. YOUR PATH — 3-card grid ── */}
-      <section id="paths" className="scroll-mt-24 py-20">
+      <section id="paths" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={pathsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${pathsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${pathsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           {/* Section divider */}
           <div className="relative flex items-center mb-16">
@@ -210,7 +214,7 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
       <section className="py-20">
         <div
           ref={statsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -234,10 +238,10 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
       </section>
 
       {/* ── 4. APPLICATION CYCLES (Minerva-style) ── */}
-      <section id="cycles" className="scroll-mt-24 py-20 bg-gray-50">
+      <section id="cycles" className="scroll-mt-24 py-16 lg:py-24 bg-gray-50">
         <div
           ref={cyclesAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${cyclesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${cyclesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -314,10 +318,10 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
       </section>
 
       {/* ── 5. FINANCIAL AID ── */}
-      <section id="aid" className="scroll-mt-24 py-20">
+      <section id="aid" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={aidAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${aidAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${aidAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative w-full min-h-[380px] md:min-h-[460px] overflow-hidden">
             <img
@@ -347,10 +351,10 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
       </section>
 
       {/* ── 6. START YOUR APPLICATION ── */}
-      <section id="apply" className="scroll-mt-24 bg-[#8A0000] py-20">
+      <section id="apply" className="scroll-mt-24 bg-[#8A0000] py-16 lg:py-24">
         <div
           ref={applyAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${applyAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${applyAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="flex flex-col items-center text-center">
             <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-white mb-6">
@@ -378,10 +382,10 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
       </section>
 
       {/* ── 7. MORE INFORMATION — link grid ── */}
-      <section id="info" className="scroll-mt-24 bg-gray-50 py-20">
+      <section id="info" className="scroll-mt-24 bg-gray-50 py-16 lg:py-24">
         <div
           ref={infoAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${infoAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${infoAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>

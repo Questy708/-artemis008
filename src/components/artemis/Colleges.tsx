@@ -122,14 +122,18 @@ export default function Colleges({ goToPage }: CollegesProps) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── Sticky Sub-header ── */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          Our Colleges
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#overview" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Overview</a>
-          <a href="#schools" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Schools</a>
-          <a href="#explore" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Explore</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              Our Colleges
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#overview" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Overview</a>
+              <a href="#schools" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Schools</a>
+              <a href="#explore" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Explore</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -160,7 +164,7 @@ export default function Colleges({ goToPage }: CollegesProps) {
       </section>
 
       {/* ── 2. OVERVIEW ── */}
-      <section id="overview" className="scroll-mt-24 max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section id="overview" className="scroll-mt-24 max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={introAnim.ref}
           className={`transition-all duration-700 ${introAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -219,10 +223,10 @@ export default function Colleges({ goToPage }: CollegesProps) {
       </section>
 
       {/* ── 3. STATS ROW ── */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-gray-50 py-16 lg:py-24">
         <div
           ref={statsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -242,10 +246,10 @@ export default function Colleges({ goToPage }: CollegesProps) {
       </section>
 
       {/* ── 4. SCHOOLS GRID ── */}
-      <section id="schools" className="scroll-mt-24 py-20">
+      <section id="schools" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={schoolsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${schoolsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${schoolsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           {/* Section divider */}
           <div className="relative flex items-center mb-16">
@@ -334,7 +338,7 @@ export default function Colleges({ goToPage }: CollegesProps) {
 
       {/* ── 5. CARD-AND-IMAGE PARALLAX ── */}
       <section className="py-20 bg-gray-50">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div className="relative w-full min-h-[380px] md:min-h-[460px] overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1400"
@@ -362,10 +366,10 @@ export default function Colleges({ goToPage }: CollegesProps) {
       </section>
 
       {/* ── 6. EXPLORE MORE ── */}
-      <section id="explore" className="scroll-mt-24 py-20">
+      <section id="explore" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={exploreAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${exploreAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${exploreAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -402,8 +406,8 @@ export default function Colleges({ goToPage }: CollegesProps) {
       </section>
 
       {/* ── 7. CRIMSON CTA BAR ── */}
-      <section className="bg-[#8A0000] py-16 px-6 lg:px-16">
-        <div className="max-w-[1000px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <section className="bg-[#8A0000] py-16 px-8 lg:px-20">
+        <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <h2 className="text-[28px] md:text-[36px] font-extrabold leading-tight tracking-tighter text-white mb-2">
               Find the school that fits your ambition

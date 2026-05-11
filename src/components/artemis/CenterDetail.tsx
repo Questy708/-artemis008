@@ -485,7 +485,7 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
   if (!center) {
     return (
       <div className="flex-1 flex flex-col bg-white">
-        <div className="max-w-[1000px] mx-auto px-6 lg:px-16 py-20 text-center">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24 text-center">
           <h1 className="text-[36px] font-bold mb-4">Center not found</h1>
           <button onClick={() => goToPage('centers-of-inquiry')} className="text-[#8A0000] border-b-2 border-[#8A0000] pb-0.5 text-[14px] font-bold uppercase tracking-widest hover:opacity-70 transition-opacity">Return to Centers of Inquiry</button>
         </div>
@@ -496,7 +496,7 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* Sub-header */}
-      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 h-[60px] shadow-sm">
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-8 lg:px-20 shrink-0 h-[60px] shadow-sm">
         <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap cursor-pointer hover:opacity-80" onClick={() => goToPage('research')}>
           Research at Artemis
         </h2>
@@ -525,7 +525,7 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
 
       {/* Stats */}
       <section className="bg-gray-50 py-12">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {center.stats.map((stat, i) => (
               <div key={i} className="relative pl-6 border-l-2 border-[#8A0000]">
@@ -539,7 +539,7 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
       </section>
 
       {/* Overview */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="relative flex items-center mb-12">
             <hr className="flex-grow border-t border-gray-200" />
@@ -553,8 +553,8 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
       </section>
 
       {/* Focus Areas */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">Research Focus</span>
@@ -576,7 +576,7 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
       </section>
 
       {/* Four Pillars Detail */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="relative flex items-center mb-12">
             <hr className="flex-grow border-t border-gray-200" />
@@ -611,8 +611,8 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
       </section>
 
       {/* Featured Projects */}
-      <section className="bg-gray-50 py-20">
-        <div ref={anim4.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim4.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim4.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">Featured Projects</span>
@@ -632,7 +632,7 @@ export default function CenterDetail({ goToPage, centerSlug }: Props) {
 
       {/* Other Centers */}
       <section className="py-20">
-        <div ref={anim5.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim5.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+        <div ref={anim5.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim5.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">Explore More</span>

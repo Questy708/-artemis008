@@ -263,16 +263,20 @@ export default function Research({ goToPage }: ResearchProps) {
   return (
     <div className="flex flex-col bg-white">
       {/* ── Sticky Sub-header — Artemis style ── */}
-      <div className="sticky top-[50px] z-40 h-[60px] bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 overflow-x-auto hide-scrollbar shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap">
-          Research at Artemis
-        </h2>
-        <div className="flex space-x-6 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
-          <a href="#join" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Join Us</a>
-          <a href="#growth" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Growth &amp; Impact</a>
-          <a href="#highlights" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Highlights</a>
-          <a href="#centers" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Centers</a>
-          <a href="#learn" className="hover:text-[#8A0000] transition-colors whitespace-nowrap">Learn More</a>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0">
+              Research at Artemis
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <a href="#join" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Join Us</a>
+              <a href="#growth" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Growth &amp; Impact</a>
+              <a href="#highlights" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Highlights</a>
+              <a href="#centers" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Centers</a>
+              <a href="#learn" className="hover:text-[#8A0000] transition-colors whitespace-nowrap shrink-0">Learn More</a>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -303,7 +307,7 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 2. REVOLUTIONIZING THE RESEARCH ENTERPRISE ── */}
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={heroAnim.ref}
           className={`transition-all duration-700 ${heroAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -370,10 +374,10 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 3. BE A PART OF ARTEMIS RESEARCH ── */}
-      <section id="join" className="scroll-mt-24 bg-gray-50 py-20">
+      <section id="join" className="scroll-mt-24 bg-gray-50 py-16 lg:py-24">
         <div
           ref={joinAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${joinAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${joinAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
             {/* Left */}
@@ -410,7 +414,7 @@ export default function Research({ goToPage }: ResearchProps) {
 
       {/* ── 4. FEATURED PROJECTS ── */}
       <section className="py-20">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           {/* Section divider */}
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -459,10 +463,10 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 5. RESEARCH GROWTH & IMPACT ── */}
-      <section id="growth" className="scroll-mt-24 py-20">
+      <section id="growth" className="scroll-mt-24 py-16 lg:py-24">
         <div
           ref={statsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -516,10 +520,10 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 6. HIGHLIGHTS ── */}
-      <section id="highlights" className="scroll-mt-24 py-20 bg-gray-50">
+      <section id="highlights" className="scroll-mt-24 py-16 lg:py-24 bg-gray-50">
         <div
           ref={highlightsAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${highlightsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${highlightsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -582,7 +586,7 @@ export default function Research({ goToPage }: ResearchProps) {
       <section className="py-20">
         <div
           ref={facilitiesAnim.ref}
-          className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${facilitiesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${facilitiesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative w-full min-h-[360px] md:min-h-[440px] overflow-hidden">
             <img
@@ -611,9 +615,9 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 8. CENTERS OF INQUIRY ── */}
-      <section id="centers" className="scroll-mt-24 py-20">
+      <section id="centers" className="scroll-mt-24 py-16 lg:py-24">
         {/* Intro — constrained width */}
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
             <span className="mx-4 text-[12px] font-bold uppercase tracking-[0.2em] text-gray-500">Centers of Inquiry</span>
@@ -640,7 +644,7 @@ export default function Research({ goToPage }: ResearchProps) {
         {/* Carousel — full bleed */}
         <div className="relative">
           {/* Nav header row */}
-          <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 mb-6 flex items-center justify-between">
+          <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 mb-6 flex items-center justify-between">
             <button
               onClick={() => goToPage('centers-of-inquiry')}
               className="flex items-center space-x-3 py-2 border-b-2 border-[#8A0000] text-[#8A0000] text-[13px] font-bold uppercase tracking-[0.2em] hover:text-black hover:border-black transition-all group"
@@ -673,7 +677,7 @@ export default function Research({ goToPage }: ResearchProps) {
           <div
             ref={centersTrackRef}
             onScroll={handleCentersScroll}
-            className="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory px-6 lg:px-[calc((100vw-1000px)/2+24px)] pb-4 hide-scrollbar"
+            className="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory px-8 lg:px-[calc((100vw-1400px)/2+24px)] pb-4 hide-scrollbar"
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
           >
             {centers.map((center, i) => (
@@ -700,7 +704,7 @@ export default function Research({ goToPage }: ResearchProps) {
           </div>
 
           {/* Progress bar */}
-          <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 mt-4">
+          <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 mt-4">
             <div className="h-[2px] bg-gray-100 w-full relative overflow-hidden">
               <div
                 className="absolute top-0 left-0 h-full bg-[#8A0000] transition-all duration-300"
@@ -712,8 +716,8 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 9. LEARN MORE ── */}
-      <section id="learn" className="scroll-mt-24 bg-gray-50 py-20">
-        <div className="max-w-[1000px] mx-auto w-full px-6 lg:px-16">
+      <section id="learn" className="scroll-mt-24 bg-gray-50 py-16 lg:py-24">
+        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
             <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#8A0000]">Resources</span>

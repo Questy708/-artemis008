@@ -95,7 +95,7 @@ function TuitionContent({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Annual Costs" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -131,8 +131,8 @@ function TuitionContent({ goToPage }: { goToPage: (page: string) => void }) {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Financial Aid" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
             Need-based aid packages
@@ -182,7 +182,7 @@ function TuitionContent({ goToPage }: { goToPage: (page: string) => void }) {
         </div>
       </section>
 
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="How Aid Works" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Applying for financial aid</h2>
@@ -230,7 +230,7 @@ function InternationalContent({ goToPage }: { goToPage: (page: string) => void }
 
   return (
     <>
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Global Admissions" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -268,8 +268,8 @@ function InternationalContent({ goToPage }: { goToPage: (page: string) => void }
         </div>
       </section>
 
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="English Proficiency" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
             Assessed through your application
@@ -310,7 +310,7 @@ function InternationalContent({ goToPage }: { goToPage: (page: string) => void }
         </div>
       </section>
 
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Visa & Records" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -354,7 +354,7 @@ function TransferContent({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Transfer Admissions" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -392,8 +392,8 @@ function TransferContent({ goToPage }: { goToPage: (page: string) => void }) {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Apply Now" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Ready to transfer?</h2>
           <p className="text-[16px] text-gray-600 leading-relaxed mb-8 max-w-2xl">
@@ -426,7 +426,7 @@ function DeadlinesContent({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Key Dates" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -465,8 +465,8 @@ function DeadlinesContent({ goToPage }: { goToPage: (page: string) => void }) {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-20">
-        <div ref={anim2.ref} className={`max-w-[1000px] mx-auto w-full px-6 lg:px-16 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section className="bg-gray-50 py-16 lg:py-24">
+        <div ref={anim2.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${anim2.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <RedLabel text="Important Notes" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="space-y-6">
@@ -518,9 +518,9 @@ function VisitCampusContent() {
   const anim1 = useInView();
 
   return (
-    <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+    <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
       <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-        <div className="flex flex-col items-center text-center py-20">
+        <div className="flex flex-col items-center text-center py-16 lg:py-24">
           <div className="text-[10px] font-bold text-[#8A0000] tracking-widest mb-6 uppercase">Coming Soon</div>
           <h2 className="text-[36px] md:text-[48px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-6">
             Visit the Artemis Network
@@ -542,9 +542,9 @@ function GraduateComingSoonContent() {
   const anim1 = useInView();
 
   return (
-    <section className="max-w-[1000px] mx-auto w-full px-6 lg:px-16 py-20">
+    <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
       <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-        <div className="flex flex-col items-center text-center py-20">
+        <div className="flex flex-col items-center text-center py-16 lg:py-24">
           <div className="text-[10px] font-bold text-[#8A0000] tracking-widest mb-6 uppercase">Under Development</div>
           <h2 className="text-[36px] md:text-[48px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-6">
             Graduate Programmes
@@ -567,7 +567,7 @@ export default function AdmissionsSubpage({ goToPage, pageId }: Props) {
   if (!config) {
     return (
       <div className="flex-1 flex flex-col bg-white">
-        <div className="max-w-[1000px] mx-auto px-6 lg:px-16 py-20 text-center">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24 text-center">
           <h1 className="text-[36px] font-bold">Page not found</h1>
           <button onClick={() => goToPage('admissions')} className="mt-6 text-[#8A0000] underline">Return to Admissions</button>
         </div>
@@ -597,12 +597,16 @@ export default function AdmissionsSubpage({ goToPage, pageId }: Props) {
   return (
     <div className="flex flex-col bg-white">
       {/* Sub-header */}
-      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-100 flex items-center px-6 lg:px-16 shrink-0 h-[60px] shadow-sm">
-        <h2 className="text-[14px] font-bold tracking-tight text-[#8A0000] mr-10 whitespace-nowrap cursor-pointer hover:opacity-80" onClick={() => goToPage('admissions')}>
-          Admissions + Aid
-        </h2>
-        <div className="hidden md:flex space-x-6 text-[12px] font-bold uppercase tracking-widest text-gray-400 overflow-x-auto hide-scrollbar">
-          <span className="text-black whitespace-nowrap border-b-2 border-[#8A0000]">{config.title}</span>
+      <div className="sticky top-[50px] z-40 bg-white border-b border-gray-200 w-full">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20">
+          <div className="flex items-center h-[52px] gap-8 overflow-x-auto hide-scrollbar">
+            <span className="text-[13px] font-bold text-[#8A0000] whitespace-nowrap shrink-0 cursor-pointer hover:opacity-80" onClick={() => goToPage('admissions')}>
+              Admissions + Aid
+            </span>
+            <div className="flex gap-8 shrink-0 text-[12px] font-bold uppercase tracking-widest text-gray-400">
+              <span className="text-black whitespace-nowrap shrink-0 border-b-2 border-[#8A0000]">{config.title}</span>
+            </div>
+          </div>
         </div>
       </div>
 
