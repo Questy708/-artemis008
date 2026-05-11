@@ -211,10 +211,11 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
       </section>
 
       {/* ── 3. ADMISSIONS BY THE NUMBERS ── */}
-      <section className="py-20">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={statsAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${statsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -234,6 +235,7 @@ export default function Admissions({ goToPage }: AdmissionsProps) {
               </div>
             ))}
           </div>
+        </div>
         </div>
       </section>
 

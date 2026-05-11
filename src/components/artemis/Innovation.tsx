@@ -139,7 +139,8 @@ export default function Innovation({ goToPage }: InnovationProps) {
       </section>
 
       {/* ── 2. OUR APPROACH ── */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={approachAnim.ref}
           className={`transition-all duration-700 ${approachAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -202,6 +203,7 @@ export default function Innovation({ goToPage }: InnovationProps) {
               </p>
             </div>
           </div>
+        </div>
         </div>
       </section>
 

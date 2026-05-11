@@ -147,7 +147,8 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 3. Overview Section ── */}
-      <section id="network" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section id="network" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={overviewAnim.ref}
           className={`transition-all duration-700 ${overviewAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -188,6 +189,7 @@ export default function CollegiumAlliance({ goToPage }: Props) {
               </blockquote>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -287,7 +289,8 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 5. How the Alliance Works ── */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={howAnim.ref}
           className={`transition-all duration-700 ${howAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -315,6 +318,7 @@ export default function CollegiumAlliance({ goToPage }: Props) {
               </div>
             ))}
           </div>
+        </div>
         </div>
       </section>
 
@@ -345,8 +349,8 @@ export default function CollegiumAlliance({ goToPage }: Props) {
       </section>
 
       {/* ── 7. Card-and-Image Parallax Section ── */}
-      <section className="py-20 px-8 lg:px-20">
-        <div className="max-w-[1400px] mx-auto">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
           <div
             ref={parallaxAnim.ref}
             className={`transition-all duration-700 ${parallaxAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}

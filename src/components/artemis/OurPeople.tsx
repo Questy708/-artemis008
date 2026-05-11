@@ -124,7 +124,8 @@ export default function OurPeople({ goToPage }: Props) {
       </section>
 
       {/* ── 2. EXPLORE ── */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={exploreAnim.ref}
           className={`transition-all duration-700 ${exploreAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -162,6 +163,7 @@ export default function OurPeople({ goToPage }: Props) {
               </button>
             ))}
           </div>
+        </div>
         </div>
       </section>
 
@@ -220,10 +222,11 @@ export default function OurPeople({ goToPage }: Props) {
       </section>
 
       {/* ── 4. FACULTY SPOTLIGHT ── */}
-      <section id="faculty" className="py-20">
+      <section id="faculty" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={spotlightAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${spotlightAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${spotlightAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -261,6 +264,7 @@ export default function OurPeople({ goToPage }: Props) {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -305,10 +309,11 @@ export default function OurPeople({ goToPage }: Props) {
       </section>
 
       {/* ── 6. WORKING AT ARTEMIS ── */}
-      <section id="staff" className="py-20">
+      <section id="staff" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={workingAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${workingAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${workingAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -393,6 +398,7 @@ export default function OurPeople({ goToPage }: Props) {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 

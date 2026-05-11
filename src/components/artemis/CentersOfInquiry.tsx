@@ -305,7 +305,8 @@ export default function CentersOfInquiry({ goToPage }: Props) {
       </section>
 
       {/* Introduction */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={introAnim.ref} className={`transition-all duration-700 ${introAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -316,6 +317,7 @@ export default function CentersOfInquiry({ goToPage }: Props) {
           <p className="text-[16px] text-gray-600 leading-relaxed mb-4 max-w-2xl">Our Centers of Inquiry stand as the epicenters of transformative research. These centers are structured to seamlessly blend curiosity-driven exploration with goal-oriented research, focusing on unraveling significant challenges. Inspired by the pursuit of knowledge as a cohesive whole, these centers are the cornerstone of our academic landscape.</p>
           <p className="text-[16px] text-gray-600 leading-relaxed mb-4 max-w-2xl">Each center is a powerhouse of interdisciplinary collaboration, bringing together researchers from diverse disciplines to tackle complex challenges. Modeled on the principles of curiosity-driven research and a commitment to truth, these centers aim not only to unravel mysteries but to address grand challenges that transcend disciplinary boundaries. The goal is to foster an environment rooted in scientific curiosity, a commitment to truth, and interdisciplinary collaboration — a collective effort to solve complex problems facing society.</p>
           <p className="text-[16px] text-gray-600 leading-relaxed max-w-2xl">They replace traditional academic departments, creating an intellectual environment where reality is seen as interconnected and holistic, preventing distortions and imbalances that might arise from an exclusive focus on specific disciplines. This approach aligns with the vision of fostering a "philosophical habit of mind," encouraging learners to perceive knowledge as unified.</p>
+        </div>
         </div>
       </section>
 
@@ -346,8 +348,9 @@ export default function CentersOfInquiry({ goToPage }: Props) {
       </section>
 
       {/* All Centers Grid */}
-      <section id="centers" className="py-20">
-        <div ref={centersAnim.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${centersAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section id="centers" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
+        <div ref={centersAnim.ref} className={`transition-all duration-700 ${centersAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
             <span className="mx-4 text-[12px] font-bold uppercase tracking-[0.2em] text-gray-500">Our Centers</span>
@@ -375,6 +378,7 @@ export default function CentersOfInquiry({ goToPage }: Props) {
               </div>
             ))}
           </div>
+        </div>
         </div>
       </section>
 
@@ -437,8 +441,9 @@ export default function CentersOfInquiry({ goToPage }: Props) {
       </section>
 
       {/* Cycles of Activity */}
-      <section id="impact" className="py-20">
-        <div ref={cyclesAnim.ref} className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${cyclesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+      <section id="impact" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
+        <div ref={cyclesAnim.ref} className={`transition-all duration-700 ${cyclesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
             <span className="mx-4 text-[12px] font-bold uppercase tracking-[0.2em] text-gray-500">Cycles of Activity</span>
@@ -470,6 +475,7 @@ export default function CentersOfInquiry({ goToPage }: Props) {
               </div>
             ))}
           </div>
+        </div>
         </div>
       </section>
 

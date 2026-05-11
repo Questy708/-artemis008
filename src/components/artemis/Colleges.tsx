@@ -164,7 +164,8 @@ export default function Colleges({ goToPage }: CollegesProps) {
       </section>
 
       {/* ── 2. OVERVIEW ── */}
-      <section id="overview" className="scroll-mt-24 max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section id="overview" className="scroll-mt-24 w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={introAnim.ref}
           className={`transition-all duration-700 ${introAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -219,6 +220,7 @@ export default function Colleges({ goToPage }: CollegesProps) {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -337,8 +339,8 @@ export default function Colleges({ goToPage }: CollegesProps) {
       </section>
 
       {/* ── 5. CARD-AND-IMAGE PARALLAX ── */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
+      <section className="w-full bg-gray-50">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
           <div className="relative w-full min-h-[380px] md:min-h-[460px] overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1400"

@@ -264,7 +264,8 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       </section>
 
       {/* ── 2. ABOUT THE SCHOOL ── */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         {/* Section divider */}
         <div className="relative flex items-center mb-16">
           <div className="flex-grow border-t border-gray-200"></div>
@@ -315,6 +316,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── 3. HIGHLIGHTS ── */}
@@ -354,7 +356,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       </section>
 
       {/* ── 4. PROGRAMS OF STUDY ── */}
-      <section className="py-20">
+      <section className="w-full bg-white py-16 lg:py-24">
         <div
           ref={programsAnim.ref}
           className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${programsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -441,7 +443,7 @@ export default function SchoolDetail({ goToPage, schoolName }: Props) {
       </section>
 
       {/* ── 6. CARD-AND-IMAGE PARALLAX ── */}
-      <section className="py-20">
+      <section className="w-full bg-white py-16 lg:py-24">
         <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
           <div className="relative w-full min-h-[380px] md:min-h-[460px] overflow-hidden">
             <img

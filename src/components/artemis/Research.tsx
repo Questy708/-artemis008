@@ -307,7 +307,8 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 2. REVOLUTIONIZING THE RESEARCH ENTERPRISE ── */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={heroAnim.ref}
           className={`transition-all duration-700 ${heroAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -371,6 +372,7 @@ export default function Research({ goToPage }: ResearchProps) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── 3. BE A PART OF ARTEMIS RESEARCH ── */}
@@ -413,8 +415,8 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 4. FEATURED PROJECTS ── */}
-      <section className="py-20">
-        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
           {/* Section divider */}
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -583,10 +585,11 @@ export default function Research({ goToPage }: ResearchProps) {
       </section>
 
       {/* ── 7. CORE RESEARCH FACILITIES ── */}
-      <section className="py-20">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={facilitiesAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${facilitiesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${facilitiesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative w-full min-h-[360px] md:min-h-[440px] overflow-hidden">
             <img
@@ -611,6 +614,7 @@ export default function Research({ goToPage }: ResearchProps) {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 

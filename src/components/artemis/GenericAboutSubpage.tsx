@@ -339,7 +339,8 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Need-Blind Admissions */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Our Commitment" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -362,6 +363,7 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
               <StatsGrid stats={pageData.access.stats} />
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -419,7 +421,8 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Financial Access */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Financial Access" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -447,6 +450,7 @@ function AccessContent({ goToPage }: { goToPage: (page: string) => void }) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* Quick Links */}
@@ -471,7 +475,8 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Global Network Intro */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Global Presence" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -494,6 +499,7 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
               <StatsGrid stats={pageData.world.stats} />
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -530,7 +536,8 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* International Partnerships */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Partnerships" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -558,6 +565,7 @@ function WorldContent({ goToPage }: { goToPage: (page: string) => void }) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* Quick Links */}
@@ -582,7 +590,8 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Visiting Artemis Intro */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Plan Your Visit" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -605,6 +614,7 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
               <StatsGrid stats={pageData.visit.stats} />
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -645,7 +655,8 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Travel & Accommodation */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Travel" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -673,6 +684,7 @@ function VisitContent({ goToPage }: { goToPage: (page: string) => void }) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* Quick Links */}
@@ -697,7 +709,8 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Working at Artemis */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Your Career" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -720,6 +733,7 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
               <StatsGrid stats={pageData.jobs.stats} />
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -752,7 +766,8 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Benefits */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Benefits" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -788,6 +803,7 @@ function JobsContent({ goToPage }: { goToPage: (page: string) => void }) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* Quick Links */}
@@ -812,7 +828,8 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
   return (
     <>
       {/* Contact Intro */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Connect" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -835,6 +852,7 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
               <StatsGrid stats={pageData.contact.stats} />
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -868,7 +886,8 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
       </section>
 
       {/* Physical Address */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Location" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -910,6 +929,7 @@ function ContactContent({ goToPage }: { goToPage: (page: string) => void }) {
               />
             </div>
           </div>
+        </div>
         </div>
       </section>
 

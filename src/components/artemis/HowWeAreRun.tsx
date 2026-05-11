@@ -173,10 +173,11 @@ export default function HowWeAreRun({ goToPage }: Props) {
       </section>
 
       {/* ── Pages in This Section ── */}
-      <section className="py-20">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={linksAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${linksAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${linksAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-12">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -199,13 +200,15 @@ export default function HowWeAreRun({ goToPage }: Props) {
             ))}
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── The Governance Model ── */}
-      <section id="governance" className="py-20 bg-gray-50">
+      <section id="governance" className="w-full bg-gray-50">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={governanceAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${governanceAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${governanceAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="mb-8 flex items-center space-x-3">
             <span className="w-8 h-[1px] bg-[#8A0000]"></span>
@@ -249,13 +252,15 @@ export default function HowWeAreRun({ goToPage }: Props) {
             ))}
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── The Seven Schools ── */}
-      <section className="py-20">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={schoolsAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${schoolsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${schoolsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -305,13 +310,15 @@ export default function HowWeAreRun({ goToPage }: Props) {
             ))}
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── Artemis University Press ── */}
-      <section id="finance" className="py-20 bg-gray-50">
+      <section id="finance" className="w-full bg-gray-50">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={pressAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${pressAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${pressAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div>
@@ -344,13 +351,15 @@ export default function HowWeAreRun({ goToPage }: Props) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── Lifelong Learning ── */}
-      <section id="policies" className="py-20">
+      <section id="policies" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={lifelongAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${lifelongAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${lifelongAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1 aspect-[4/3] bg-gray-200 overflow-hidden">
@@ -383,13 +392,15 @@ export default function HowWeAreRun({ goToPage }: Props) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── Teaser Cards ── */}
-      <section className="py-20 bg-gray-50">
+      <section className="w-full bg-gray-50">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={teaserAnim.ref}
-          className={`max-w-[1400px] mx-auto w-full px-8 lg:px-20 transition-all duration-700 ${teaserAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-all duration-700 ${teaserAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="relative flex items-center mb-16">
             <div className="flex-grow border-t border-gray-200"></div>
@@ -417,6 +428,7 @@ export default function HowWeAreRun({ goToPage }: Props) {
               </div>
             ))}
           </div>
+        </div>
         </div>
       </section>
 

@@ -128,7 +128,8 @@ export default function TheUniversity({ goToPage }: Props) {
       </section>
 
       {/* ── Pages in This Section ── */}
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div className="relative flex items-center mb-12">
           <div className="flex-grow border-t border-gray-200"></div>
           <span className="mx-4 text-[12px] font-bold uppercase tracking-[0.2em] text-gray-500">
@@ -153,10 +154,12 @@ export default function TheUniversity({ goToPage }: Props) {
             </button>
           ))}
         </div>
+        </div>
       </section>
 
       {/* ── The Micro-Colleges ── */}
-      <section id="micro-colleges" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-24">
+      <section id="micro-colleges" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={microCollegesAnim.ref}
           className={`transition-all duration-700 ${microCollegesAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -204,6 +207,7 @@ export default function TheUniversity({ goToPage }: Props) {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -290,7 +294,8 @@ export default function TheUniversity({ goToPage }: Props) {
       </section>
 
       {/* ── Schools and Research Divisions ── */}
-      <section id="schools" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-24">
+      <section id="schools" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={schoolsAnim.ref}
           className={`transition-all duration-700 ${schoolsAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -344,10 +349,12 @@ export default function TheUniversity({ goToPage }: Props) {
             ))}
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── Artemis University Press ── */}
-      <section id="press" className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 pb-24">
+      <section id="press" className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div
           ref={pressAnim.ref}
           className={`transition-all duration-700 ${pressAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -411,11 +418,12 @@ export default function TheUniversity({ goToPage }: Props) {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* ── Artemis Lifelong Learning ── */}
-      <section id="lifelong-learning" className="bg-gray-50 py-24">
-        <div className="max-w-[1400px] mx-auto w-full px-8 lg:px-20">
+      <section id="lifelong-learning" className="w-full bg-gray-50">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
           <div
             ref={lifelongAnim.ref}
             className={`transition-all duration-700 ${lifelongAnim.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}

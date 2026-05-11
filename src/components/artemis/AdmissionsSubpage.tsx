@@ -95,7 +95,8 @@ function TuitionContent({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Annual Costs" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -128,6 +129,7 @@ function TuitionContent({ goToPage }: { goToPage: (page: string) => void }) {
               <span className="text-[18px] font-black text-[#8A0000] text-right">$56,600</span>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -182,7 +184,8 @@ function TuitionContent({ goToPage }: { goToPage: (page: string) => void }) {
         </div>
       </section>
 
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="How Aid Works" />
           <h2 className="text-[28px] font-extrabold tracking-tighter text-[#141414] mb-8">Applying for financial aid</h2>
@@ -217,6 +220,7 @@ function TuitionContent({ goToPage }: { goToPage: (page: string) => void }) {
             </div>
           </div>
         </div>
+        </div>
       </section>
     </>
   );
@@ -230,7 +234,8 @@ function InternationalContent({ goToPage }: { goToPage: (page: string) => void }
 
   return (
     <>
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Global Admissions" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -265,6 +270,7 @@ function InternationalContent({ goToPage }: { goToPage: (page: string) => void }
               <div className="text-[12px] text-gray-500 leading-snug">Regardless of nationality</div>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -310,7 +316,8 @@ function InternationalContent({ goToPage }: { goToPage: (page: string) => void }
         </div>
       </section>
 
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim3.ref} className={`transition-all duration-700 ${anim3.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Visa & Records" />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
@@ -342,6 +349,7 @@ function InternationalContent({ goToPage }: { goToPage: (page: string) => void }
             </div>
           </div>
         </div>
+        </div>
       </section>
     </>
   );
@@ -354,7 +362,8 @@ function TransferContent({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Transfer Admissions" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -389,6 +398,7 @@ function TransferContent({ goToPage }: { goToPage: (page: string) => void }) {
               <p className="text-[14px] text-gray-600 leading-relaxed">Transfer students are eligible for the same need-based financial aid as first-year students, following the same application process and deadlines. Aid is determined by demonstrated financial need, not by entry pathway.</p>
             </div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -426,7 +436,8 @@ function DeadlinesContent({ goToPage }: { goToPage: (page: string) => void }) {
 
   return (
     <>
-      <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+      <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
         <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <SectionDivider label="Key Dates" />
           <h2 className="text-[36px] md:text-[42px] font-extrabold leading-[1.05] tracking-tighter text-[#141414] mb-8">
@@ -462,6 +473,7 @@ function DeadlinesContent({ goToPage }: { goToPage: (page: string) => void }) {
               </tbody>
             </table>
           </div>
+        </div>
         </div>
       </section>
 
@@ -518,7 +530,8 @@ function VisitCampusContent() {
   const anim1 = useInView();
 
   return (
-    <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+    <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
       <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
         <div className="flex flex-col items-center text-center py-16 lg:py-24">
           <div className="text-[10px] font-bold text-[#8A0000] tracking-widest mb-6 uppercase">Coming Soon</div>
@@ -533,6 +546,7 @@ function VisitCampusContent() {
           </div>
         </div>
       </div>
+      </div>
     </section>
   );
 }
@@ -542,7 +556,8 @@ function GraduateComingSoonContent() {
   const anim1 = useInView();
 
   return (
-    <section className="max-w-[1400px] mx-auto w-full px-8 lg:px-20 py-16 lg:py-24">
+    <section className="w-full bg-white">
+        <div className="max-w-[1400px] mx-auto px-8 lg:px-20 py-16 lg:py-24">
       <div ref={anim1.ref} className={`transition-all duration-700 ${anim1.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
         <div className="flex flex-col items-center text-center py-16 lg:py-24">
           <div className="text-[10px] font-bold text-[#8A0000] tracking-widest mb-6 uppercase">Under Development</div>
@@ -556,6 +571,7 @@ function GraduateComingSoonContent() {
             Coming Soon
           </div>
         </div>
+      </div>
       </div>
     </section>
   );
